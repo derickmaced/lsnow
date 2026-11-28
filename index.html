@@ -412,57 +412,6 @@ body{font-family:var(--font);background:var(--black);color:var(--white);overflow
 .svc-btn{display:inline-flex;align-items:center;gap:6px;font-size:.76rem;font-weight:700;color:var(--gold);background:rgba(245,196,0,.08);border:1px solid rgba(245,196,0,.2);border-radius:50px;padding:7px 14px;transition:all .2s;cursor:pointer;}
 .svc-btn:hover{background:rgba(245,196,0,.16);gap:10px;}
 
-/* ── TRABALHOS RECENTES (vitrine de fotos) ── */
-.works-cta-m{display:none;justify-content:center;margin-top:40px;}
-.works-section{background:var(--dark2);padding:10px 0 120px;position:relative;overflow:hidden;}
-.works-wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:72px;align-items:center;}
-.works-text .headline{font-size:clamp(2rem,3.5vw,3rem);}
-.works-text .subtext{margin-top:16px;}
-.works-nav{display:flex;align-items:center;gap:18px;margin:34px 0 36px;}
-.works-count{font-size:.85rem;font-weight:600;letter-spacing:.08em;color:var(--light);font-variant-numeric:tabular-nums;min-width:62px;}
-.works-count b{color:var(--gold);font-weight:800;font-size:1.25rem;letter-spacing:-.02em;}
-.works-arrows{display:flex;gap:10px;}
-.works-arrow{width:46px;height:46px;border-radius:50%;background:transparent;border:1px solid var(--gray);color:var(--white);display:grid;place-items:center;cursor:pointer;transition:border-color .2s,background .2s,color .2s;-webkit-tap-highlight-color:transparent;}
-.works-arrow:hover{border-color:var(--gold);color:var(--gold);background:rgba(245,196,0,.06);}
-.works-arrow:focus-visible{outline:2px solid var(--gold);outline-offset:2px;}
-.works-stage{position:relative;aspect-ratio:1/1;max-width:520px;width:100%;margin-left:auto;}
-.works-stage::before,.works-stage::after{content:'';position:absolute;inset:0;border-radius:24px;border:1px solid var(--gray);background:var(--dark3);}
-.works-stage::before{transform:rotate(-5deg) translate(-14px,10px);opacity:.55;}
-.works-stage::after{transform:rotate(3deg) translate(12px,6px);opacity:.8;}
-.works-glow{position:absolute;inset:-12%;background:radial-gradient(circle at 50% 50%,rgba(245,196,0,.12),transparent 62%);pointer-events:none;}
-.works-photo{position:absolute;inset:0;z-index:2;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.08);background:var(--dark3);box-shadow:0 30px 70px rgba(0,0,0,.5);cursor:zoom-in;padding:0;margin:0;-webkit-tap-highlight-color:transparent;}
-.works-photo:focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
-.works-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:0;transform:scale(1.07);transition:opacity .9s ease,transform 6.5s ease-out;-webkit-user-drag:none;user-select:none;}
-.works-photo img.on{opacity:1;transform:scale(1);}
-.works-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(13,13,13,.45),transparent 22%);pointer-events:none;z-index:1;}
-.works-bars{position:absolute;top:14px;left:14px;right:14px;z-index:3;display:flex;gap:4px;pointer-events:none;}
-.works-bars span{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.25);overflow:hidden;}
-.works-bars span::after{content:'';display:block;height:100%;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left;}
-.works-bars span.done::after{transform:scaleX(1);}
-.works-bars span.now::after{animation:works-fill var(--works-step,4.5s) linear forwards;}
-.works-stage.paused .works-bars span.now::after{animation-play-state:paused;}
-@keyframes works-fill{to{transform:scaleX(1);}}
-@media (prefers-reduced-motion:reduce){.works-photo img{transition:opacity .2s;transform:none;}.works-bars span.now::after{animation:none;transform:scaleX(1);}}
-@media(max-width:960px){
-  .works-wrap{grid-template-columns:1fr;gap:44px;}
-  .works-text{text-align:center;}
-  .works-text .subtext{margin-left:auto;margin-right:auto;}
-  .works-nav{justify-content:center;margin:26px 0 0;}
-  .works-text .btn-gold{display:none;}
-  .works-stage{margin:0 auto;max-width:460px;}
-  .works-cta-m{display:flex;}
-}
-@media(max-width:600px){
-  .works-section{padding:0 0 80px;}
-  .works-text .headline{font-size:clamp(1.75rem,8vw,2.2rem);}
-  .works-stage{max-width:none;width:calc(100% - 16px);}
-  .works-stage::before{transform:rotate(-4deg) translate(-8px,8px);}
-  .works-stage::after{transform:rotate(2.5deg) translate(8px,5px);}
-  .works-photo,.works-stage::before,.works-stage::after{border-radius:18px;}
-  .works-arrow{width:42px;height:42px;}
-  .works-cta-m{margin-top:34px;}
-}
-
 /* ── SERVICE MODAL ── */
 .svc-modal-overlay{position:fixed;inset:0;z-index:20000;background:rgba(0,0,0,.88);backdrop-filter:blur(16px);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s;}
 .svc-modal-overlay.open{opacity:1;pointer-events:all;}
@@ -623,12 +572,12 @@ body{font-family:var(--font);background:var(--black);color:var(--white);overflow
 }
 /* PC: selo do Google maior */
 @media(min-width:1024px){
-  .google-float{bottom:28px;left:28px;padding:18px 24px;gap:18px;border-radius:20px;min-width:320px;}
-  .g-logo{width:44px;height:44px;}
-  .g-title{font-size:.92rem;}
+  .google-float{bottom:28px;left:28px;padding:14px 18px;gap:14px;border-radius:18px;min-width:250px;}
+  .g-logo{width:34px;height:34px;}
+  .g-title{font-size:.8rem;}
   .g-stars span{font-size:1.2rem;}
   .g-count{font-size:.8rem;}
-  .g-rating-num{font-size:2.1rem;}
+  .g-rating-num{font-size:1.6rem;}
   a.wa-float{bottom:28px;right:28px;width:72px;height:72px;}
   /* Cabeçalho maior no PC */
   .nav{height:76px;padding:0 48px;}
@@ -646,27 +595,57 @@ body{font-family:var(--font);background:var(--black);color:var(--white);overflow
 .cta-section h2 em{font-style:normal;color:var(--gold);}
 .cta-section p{font-size:1rem;color:var(--light);font-weight:300;margin-bottom:40px;max-width:420px;margin-left:auto;margin-right:auto;}
 
+
+/* ── HERO TRUST ── */
+.hero-trust{animation:heroTrustIn .7s ease-out 1s both;position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 14px;margin-top:26px;font-size:.85rem;color:var(--light);}
+@keyframes heroTrustIn{from{opacity:0;transform:translateY(16px);}to{opacity:1;transform:none;}}
+.hero-trust b{color:var(--white);font-weight:700;}
+.hero-trust span:first-child b{color:var(--gold);}
+.hero-trust i{width:4px;height:4px;border-radius:50%;background:var(--gold);opacity:.6;}
+/* ── SERVIÇO EM DESTAQUE ── */
+.svc-card{position:relative;}
+.svc-flag{position:absolute;top:14px;right:14px;z-index:3;background:var(--gold);color:#000;font-size:.68rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:5px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.4);}
+/* ── INSTAGRAM ── */
+.ig-section{background:var(--dark);padding:110px 0 100px;overflow:hidden;}
+.ig-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:44px;}
+.ig-head .subtext{margin-top:12px;}
+.ig-follow{white-space:nowrap;}
+.ig-slider{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);}
+.ig-slider::-webkit-scrollbar{display:none;}
+.ig-track{display:flex;width:max-content;}
+.ig-row{display:flex;gap:16px;padding-right:16px;}
+.ig-track.ig-anim{animation:igRoll 60s linear infinite;}
+.ig-slider:hover .ig-track{animation-play-state:paused;}
+@keyframes igRoll{to{transform:translateX(-50%);}}
+.ig-card{position:relative;flex:0 0 220px;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,.08);text-decoration:none;transition:transform .25s,border-color .25s;}
+.ig-card:hover{transform:translateY(-4px);border-color:var(--gold);}
+.ig-card img{width:100%;height:100%;object-fit:cover;display:block;}
+.ig-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.85));}
+.ig-card span{position:absolute;left:14px;right:14px;bottom:14px;z-index:2;color:#fff;font-size:.85rem;font-weight:600;line-height:1.35;}
+.ig-play{position:absolute;top:12px;right:12px;z-index:2;filter:drop-shadow(0 2px 6px rgba(0,0,0,.6));}
+@media(max-width:768px){.ig-section{padding:80px 0 70px;}.ig-card{flex-basis:168px;}.ig-track.ig-anim{animation-duration:45s;}}
+
 /* ── CONTACT ── */
-.contact-section{background:#f5f5f7;padding:110px 0;}
+.contact-section{background:var(--dark);padding:110px 0;border-top:1px solid rgba(255,255,255,.06);}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start;}
-.contact-h3{font-size:1.7rem;font-weight:800;letter-spacing:-.03em;margin-bottom:22px;color:#0d0d0d;}
+.contact-h3{font-size:1.7rem;font-weight:800;letter-spacing:-.03em;margin-bottom:22px;color:var(--white);}
 .contact-line{display:flex;align-items:flex-start;gap:14px;margin-bottom:20px;}
 .contact-icon{width:42px;height:42px;background:rgba(184,154,0,.12);border:1px solid rgba(184,154,0,.25);border-radius:11px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-.contact-icon svg{color:#b89a00;}
-.contact-line-text strong{display:block;font-size:.83rem;font-weight:600;margin-bottom:2px;color:#1a1a1a;}
-.contact-line-text span{font-size:.83rem;color:#555;}
+.contact-icon svg{color:var(--gold);}
+.contact-line-text strong{display:block;font-size:.83rem;font-weight:600;margin-bottom:2px;color:var(--white);}
+.contact-line-text span{font-size:.83rem;color:var(--light);}
 .form{display:flex;flex-direction:column;gap:12px;}
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
-.form label{font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#777;display:block;margin-bottom:5px;}
+.form label{font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--light);display:block;margin-bottom:5px;}
 .form input,.form textarea,.form select{
-  width:100%;background:#fff;
-  border:1px solid #ccc;border-radius:10px;
-  padding:12px 14px;color:#1a1a1a;
+  width:100%;background:#1c1c1e;
+  border:1px solid #2e2e32;border-radius:10px;
+  padding:12px 14px;color:var(--white);
   font-family:var(--font);font-size:.87rem;outline:none;
   transition:border-color .2s,background .2s;
 }
-.form input:focus,.form textarea:focus,.form select:focus{border-color:rgba(184,154,0,.6);background:#fffdf0;}
-.form select option{background:#fff;color:#1a1a1a;}
+.form input:focus,.form textarea:focus,.form select:focus{border-color:rgba(245,196,0,.6);background:#222224;}
+.form select option{background:#1c1c1e;color:#f0f0f3;}
 .form textarea{min-height:96px;resize:vertical;}
 .form-submit{
   background:var(--gold);color:#000;border:none;padding:14px;
@@ -869,19 +848,20 @@ footer{background:var(--black);border-top:1px solid var(--gray);padding:52px 48p
   </div>
 
   <!-- Text — z=2, centralizado -->
-  <div class="hero-label" id="heroLabel">Segurança Eletrônica Profissional</div>
+  <div class="hero-label" id="heroLabel">Segurança eletrônica · Alphaville e região</div>
   <h1 id="heroTitle">
-  <span class="line1">Segurança Inteligente</span>
+  <span class="line1">Segurança eletrônica</span>
   <span class="line2">em Alphaville e região</span>
 </h1>
-  <p class="hero-sub" id="heroSub">Câmeras, alarmes, controle de acesso e automação com tecnologia de ponta. Protegendo o que importa com inovação e confiabilidade.</p>
+  <p class="hero-sub" id="heroSub">Motor de portão, fechadura digital, câmeras, alarme e cerca elétrica com instalação profissional. Orçamento grátis pelo WhatsApp.</p>
   <div class="hero-actions" id="heroActions">
     <a href="https://wa.me/5511957696353?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20L.S%20Now%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="btn-gold" onclick="gtag_report_conversion();">
-      Solicitar Orçamento
+      Orçamento grátis no WhatsApp
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
     </a>
-    <a href="#servicos" class="btn-ghost">Ver Serviços</a>
+    <a href="#servicos" class="btn-ghost">Ver serviços</a>
   </div>
+  <div class="hero-trust"><span><b>★ 5.0</b> no Google</span><i></i><span><b>+500</b> instalações</span><i></i><span>Parceiro <b>Intelbras</b></span></div>
 
   <!-- Scroll hint — bottom, sem colidir com buttons -->
   <div class="hero-scroll-hint" id="scrollHint">
@@ -958,132 +938,69 @@ footer{background:var(--black);border-top:1px solid var(--gray);padding:52px 48p
     <div class="services-header gsap-fade">
       <div class="tag">Nossos Serviços</div>
       <h2 class="headline" style="text-align:center;">Soluções completas<br><em>em segurança</em>.</h2>
-      <p class="subtext" style="text-align:center;margin:12px auto 0;max-width:480px;">Clique em qualquer serviço para ver projetos e instalações realizadas.</p>
+      <p class="subtext" style="text-align:center;margin:12px auto 0;max-width:480px;">Toque em um serviço pra ver fotos de instalações reais.</p>
     </div>
     <div class="services-grid-6">
+      <div class="svc-card gsap-fade" onclick="openSvc('portao')">
+        <div class="svc-card-img"><img src="portao1.webp" alt="Automatização de Portão instalada" loading="lazy"></div>
+        <div class="svc-flag">Pronta entrega</div><div class="svc-num">01</div>
+        <div class="svc-icon-area"><div class="svc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h6v8h-6"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div><div class="svc-title">Motor de Portão e Trava Elétrica</div></div>
+        <div class="svc-body"><p class="svc-desc">Instalação, troca e manutenção de motores Garen e Rossi para portões deslizantes e basculantes.</p><div class="svc-btn">Ver projetos <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div></div>
+      </div>
+      <div class="svc-card gsap-fade" onclick="openSvc('acesso')">
+        <div class="svc-card-img"><img src="porteiro1.webp" alt="Controle de Acesso instalado" loading="lazy"></div>
+        <div class="svc-flag">Pronta entrega</div><div class="svc-num">02</div>
+        <div class="svc-icon-area"><div class="svc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div><div class="svc-title">Fechadura Digital e Controle de Acesso</div></div>
+        <div class="svc-body"><p class="svc-desc">Fechaduras com senha, biometria, tag e Wi-Fi. Também reconhecimento facial e cartões RFID.</p><div class="svc-btn">Ver projetos <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div></div>
+      </div>
+    
       <div class="svc-card gsap-fade" onclick="openSvc('cameras')">
         <div class="svc-card-img"><img src="camera 2.webp" alt="Câmera de Segurança instalada" loading="lazy"></div>
-        <div class="svc-num">01</div>
+        <div class="svc-num">03</div>
         <div class="svc-icon-area"><div class="svc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div><div class="svc-title">Câmera de Segurança</div></div>
         <div class="svc-body"><p class="svc-desc">Câmeras internas e externas com acesso remoto, visão noturna e gravação 24h em alta definição.</p><div class="svc-btn">Ver projetos <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div></div>
       </div>
       <div class="svc-card gsap-fade" onclick="openSvc('cerca')">
         <div class="svc-card-img"><img src="cerca1.webp" alt="Cerca Elétrica instalada" loading="lazy"></div>
-        <div class="svc-num">02</div>
+        <div class="svc-num">04</div>
         <div class="svc-icon-area"><div class="svc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2v20M11 2v20"/><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="10" x2="20" y2="10"/><line x1="4" y1="14" x2="20" y2="14"/><line x1="4" y1="18" x2="20" y2="18"/></svg></div><div class="svc-title">Cerca Elétrica</div></div>
         <div class="svc-body"><p class="svc-desc">Proteção perimetral de alta performance para residências, condomínios e empresas.</p><div class="svc-btn">Ver projetos <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div></div>
       </div>
       <div class="svc-card gsap-fade" onclick="openSvc('video')">
         <div class="svc-card-img"><img src="videoporteiro.webp" alt="Vídeo Porteiro instalado" loading="lazy"></div>
-        <div class="svc-num">03</div>
+        <div class="svc-num">05</div>
         <div class="svc-icon-area"><div class="svc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 10l4.553-2.069A1 1 0 0121 8.87v6.26a1 1 0 01-1.447.899L15 14M3 8a2 2 0 012-2h10a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V8z"/></svg></div><div class="svc-title">Vídeo Porteiro</div></div>
         <div class="svc-body"><p class="svc-desc">Controle de acesso com vídeo porteiro, abertura remota pelo celular e registro de visitantes.</p><div class="svc-btn">Ver projetos <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div></div>
       </div>
       <div class="svc-card gsap-fade" onclick="openSvc('alarme')">
         <div class="svc-card-img"><img src="alarme1.webp" alt="Alarme instalado" loading="lazy"></div>
-        <div class="svc-num">04</div>
+        <div class="svc-num">06</div>
         <div class="svc-icon-area"><div class="svc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg></div><div class="svc-title">Alarme</div></div>
         <div class="svc-body"><p class="svc-desc">Sistemas monitorados 24h com sensores de movimento, abertura e fumaça. Sirene de alta potência.</p><div class="svc-btn">Ver projetos <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div></div>
-      </div>
-      <div class="svc-card gsap-fade" onclick="openSvc('portao')">
-        <div class="svc-card-img"><img src="portao1.webp" alt="Automatização de Portão instalada" loading="lazy"></div>
-        <div class="svc-num">05</div>
-        <div class="svc-icon-area"><div class="svc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h6v8h-6"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div><div class="svc-title">Automatização de Portão e Travas Elétricas</div></div>
-        <div class="svc-body"><p class="svc-desc">Motores Garen para portões deslizantes e basculantes, travas elétricas e controle remoto completo.</p><div class="svc-btn">Ver projetos <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div></div>
-      </div>
-      <div class="svc-card gsap-fade" onclick="openSvc('acesso')">
-        <div class="svc-card-img"><img src="porteiro1.webp" alt="Controle de Acesso instalado" loading="lazy"></div>
-        <div class="svc-num">06</div>
-        <div class="svc-icon-area"><div class="svc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div><div class="svc-title">Controle de Acesso / Fechadura</div></div>
-        <div class="svc-body"><p class="svc-desc">Fechaduras digitais, biometria, reconhecimento facial e cartões RFID para acesso inteligente.</p><div class="svc-btn">Ver projetos <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══ TRABALHOS RECENTES ══ -->
-<section class="works-section" id="trabalhos" aria-labelledby="trabalhos-titulo">
-  <div class="container works-wrap">
-    <div class="works-text gsap-fade">
-      <div class="tag">Trabalhos recentes</div>
-      <h2 class="headline" id="trabalhos-titulo">Instalações <em>reais</em> da nossa equipe.</h2>
-      <p class="subtext">Cada foto é de um cliente nosso em Alphaville e região, com acabamento caprichado e equipamento Intelbras.</p>
-      <div class="works-nav">
-        <div class="works-count" id="worksCount" aria-live="polite"><b>01</b> / 15</div>
-        <div class="works-arrows">
-          <button type="button" class="works-arrow" id="worksPrev" aria-label="Foto anterior"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></button>
-          <button type="button" class="works-arrow" id="worksNext" aria-label="Próxima foto"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
-        </div>
-      </div>
-      <a href="https://wa.me/5511957696353?text=Ol%C3%A1!%20Vi%20os%20trabalhos%20no%20site%20da%20L.S%20Now%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="btn-gold" onclick="gtag_report_conversion();">Quero um orçamento <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<!-- ══ INSTAGRAM ══ (capas em img/insta/<código>.jpg; pra trocar, edite a lista de cards) -->
+<section class="ig-section" id="instagram" aria-labelledby="ig-titulo">
+  <div class="container ig-head gsap-fade">
+    <div>
+      <div class="tag">Instagram</div>
+      <h2 class="headline" id="ig-titulo">Instalações <em>reais</em>, toda semana.</h2>
+      <p class="subtext">Acompanhe os trabalhos da equipe em Alphaville e região no <b>@l.s_now</b>.</p>
     </div>
-    <div class="works-stage gsap-fade" id="worksStage">
-      <div class="works-glow"></div>
-      <button type="button" class="works-photo" id="worksPhoto" aria-label="Ampliar foto da instalação"></button>
-      <div class="works-bars" id="worksBars"></div>
-    </div>
+    <a class="btn-gold ig-follow" href="https://www.instagram.com/l.s_now/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor"/></svg> Seguir @l.s_now</a>
   </div>
-  <div class="works-cta-m"><a href="https://wa.me/5511957696353?text=Ol%C3%A1!%20Vi%20os%20trabalhos%20no%20site%20da%20L.S%20Now%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="btn-gold" onclick="gtag_report_conversion();">Quero um orçamento <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
+  <div class="ig-slider"><div class="ig-track"><div class="ig-row"><a class="ig-card" href="https://www.instagram.com/reel/Dcdd76sR8-E/" target="_blank" rel="noopener"><img src="img/insta/Dcdd76sR8-E.jpg" alt="Motor Garen instalado" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Motor Garen instalado</span></a><a class="ig-card" href="https://www.instagram.com/reel/DDsocFuPfs7/" target="_blank" rel="noopener"><img src="img/insta/DDsocFuPfs7.jpg" alt="Motor deslizante Rossi" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Motor deslizante Rossi</span></a><a class="ig-card" href="https://www.instagram.com/reel/DT9QEFwAEYD/" target="_blank" rel="noopener"><img src="img/insta/DT9QEFwAEYD.jpg" alt="48 câmeras: cliente satisfeito" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>48 câmeras: cliente satisfeito</span></a><a class="ig-card" href="https://www.instagram.com/reel/DDp8P4NPMDx/" target="_blank" rel="noopener"><img src="img/insta/DDp8P4NPMDx.jpg" alt="Motor basculante Rossi" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Motor basculante Rossi</span></a><a class="ig-card" href="https://www.instagram.com/p/DbWNDS1FD4D/" target="_blank" rel="noopener"><img src="img/insta/DbWNDS1FD4D.jpg" alt="7 erros que deixam sua casa vulnerável" loading="lazy" decoding="async" width="480" height="853"><span>7 erros que deixam sua casa vulnerável</span></a><a class="ig-card" href="https://www.instagram.com/reel/DDa28-Fv9YO/" target="_blank" rel="noopener"><img src="img/insta/DDa28-Fv9YO.jpg" alt="Vídeo porteiro Intelbras" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Vídeo porteiro Intelbras</span></a><a class="ig-card" href="https://www.instagram.com/reel/DDIsBIUPXAV/" target="_blank" rel="noopener"><img src="img/insta/DDIsBIUPXAV.jpg" alt="Motor Rossi New BV nano" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Motor Rossi New BV nano</span></a><a class="ig-card" href="https://www.instagram.com/reel/DKAtgJbPFd-/" target="_blank" rel="noopener"><img src="img/insta/DKAtgJbPFd-.jpg" alt="Câmera LPR que lê placa" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Câmera LPR que lê placa</span></a><a class="ig-card" href="https://www.instagram.com/reel/DbW3MxNgQZ-/" target="_blank" rel="noopener"><img src="img/insta/DbW3MxNgQZ-.jpg" alt="Mais uma cerca elétrica" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Mais uma cerca elétrica</span></a><a class="ig-card" href="https://www.instagram.com/reel/DFghH37vsYg/" target="_blank" rel="noopener"><img src="img/insta/DFghH37vsYg.jpg" alt="Portão automatizado" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Portão automatizado</span></a></div></div></div>
 </section>
 <script>
   (() => {
-    // As melhores fotos, na ordem em que aparecem. Para trocar, é só editar a lista.
-    const photos = ['camera4.webp','cerca1.webp','camera8.webp','porteiro1.webp','camera 1.webp','cerca3.webp','camera3.webp',
-      'porteiro7.webp','camera 2.webp','porteiro6.webp','cerca2.webp','camera9.webp','portyeiro5.webp','portao2.webp','videoporteiro.webp'];
-    const STEP = 4500;
-    const stage = document.getElementById('worksStage'), box = document.getElementById('worksPhoto');
-    const bars = document.getElementById('worksBars'), count = document.getElementById('worksCount');
-    const pad = n => String(n).padStart(2, '0');
-    stage.style.setProperty('--works-step', STEP + 'ms');
-    bars.innerHTML = photos.map(() => '<span></span>').join('');
-    count.innerHTML = '<b>01</b> / ' + pad(photos.length);
-    let cur = -1, timer = null, visible = false, hover = false, seq = 0;
-    const preload = i => { const im = new Image(); im.src = photos[i]; };
-    const go = i => {
-      cur = (i + photos.length) % photos.length;
-      const my = ++seq, img = new Image();
-      img.alt = 'Instalação realizada pela L.S Now'; img.decoding = 'async'; img.draggable = false; img.src = photos[cur];
-      const swap = () => {
-        if (my !== seq) return;
-        box.append(img);
-        requestAnimationFrame(() => requestAnimationFrame(() => img.classList.add('on')));
-        const old = [...box.querySelectorAll('img')].slice(0, -1);
-        setTimeout(() => old.forEach(o => o.remove()), 950);
-      };
-      img.decode ? img.decode().then(swap, swap) : swap();
-      [...bars.children].forEach((b, k) => { b.className = k < cur ? 'done' : ''; });
-      const now = bars.children[cur]; void now.offsetWidth; now.className = 'now';
-      count.innerHTML = '<b>' + pad(cur + 1) + '</b> / ' + pad(photos.length);
-      preload((cur + 1) % photos.length);
-      schedule();
-    };
-    const running = () => visible && !hover && !document.hidden && !matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let left = STEP, started = 0;
-    const schedule = () => { clearTimeout(timer); left = STEP; resume(); };
-    const resume = () => {
-      clearTimeout(timer); stage.classList.toggle('paused', !running());
-      if (!running()) return;
-      started = Date.now(); timer = setTimeout(() => go(cur + 1), left);
-    };
-    const pause = () => { if (timer && !stage.classList.contains('paused')) left = Math.max(0, left - (Date.now() - started)); clearTimeout(timer); timer = null; stage.classList.add('paused'); };
-    const update = () => running() ? resume() : pause();
-    box.onclick = () => openLightbox(photos[cur]);
-    document.getElementById('worksPrev').onclick = () => go(cur - 1);
-    document.getElementById('worksNext').onclick = () => go(cur + 1);
-    if (matchMedia('(hover: hover)').matches) {
-      stage.addEventListener('mouseenter', () => { hover = true; update(); });
-      stage.addEventListener('mouseleave', () => { hover = false; update(); });
-    }
-    // arrastar para o lado no celular
-    let x0 = null;
-    box.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
-    box.addEventListener('touchend', e => {
-      if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null;
-      if (Math.abs(dx) > 40) { e.preventDefault(); go(cur + (dx < 0 ? 1 : -1)); }
-    });
-    document.addEventListener('visibilitychange', update);
-    new IntersectionObserver(e => { visible = e[0].isIntersecting; update(); }, { threshold: .35 }).observe(stage);
-    go(0);
+    const t = document.querySelector('#instagram .ig-track');
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const c = t.firstElementChild.cloneNode(true); c.setAttribute('aria-hidden','true');
+    c.querySelectorAll('a').forEach(a => a.tabIndex = -1); t.append(c);
+    t.classList.add('ig-anim');
   })();
 </script>
 
@@ -1233,7 +1150,7 @@ footer{background:var(--black);border-top:1px solid var(--gray);padding:52px 48p
       <details class="faq-item"><summary>Vocês atendem condomínios e empresas?</summary><p>Sim. Fazemos projetos para casas, condomínios e empresas, desde uma câmera até sistemas completos com cerca, alarme e controle de acesso.</p></details>
       <details class="faq-item"><summary>Qual o horário de atendimento?</summary><p>Atendemos de segunda a sexta, das 9h às 18h.</p></details>
     </div>
-    <p class="faq-services">Saiba mais sobre cada serviço: <a href="/cameras-de-seguranca/">Câmera de Segurança</a> · <a href="/cerca-eletrica/">Cerca Elétrica</a> · <a href="/video-porteiro/">Vídeo Porteiro</a> · <a href="/alarmes/">Alarme</a> · <a href="/automatizacao-de-portao/">Automatização</a> · <a href="/controle-de-acesso/">Controle de Acesso</a> · <a href="/fechadura-digital/">Fechadura Digital</a></p>
+    <p class="faq-services">Saiba mais sobre cada serviço: <a href="/cameras-de-seguranca/">Câmera de Segurança</a> · <a href="/cerca-eletrica/">Cerca Elétrica</a> · <a href="/video-porteiro/">Vídeo Porteiro</a> · <a href="/alarmes/">Alarme</a> · <a href="/automatizacao-de-portao/">Motor de Portão</a> · <a href="/controle-de-acesso/">Controle de Acesso</a> · <a href="/fechadura-digital/">Fechadura Digital</a></p>
   </div>
 </section>
 
@@ -1259,7 +1176,7 @@ footer{background:var(--black);border-top:1px solid var(--gray);padding:52px 48p
   <div class="container">
     <div class="contact-grid">
       <div class="gsap-fade">
-        <div class="tag" style="color:#b89a00;">Fale Conosco</div>
+        <div class="tag">Fale Conosco</div>
         <h3 class="contact-h3">Estamos prontos<br>para te atender.</h3>
         <div class="contact-line"><div class="contact-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .99h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.77a16 16 0 006.29 6.29l1.14-1.16a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div><div class="contact-line-text"><strong>WhatsApp</strong><span>(11) 95769-6353</span></div></div>
         <div class="contact-line"><div class="contact-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div class="contact-line-text"><strong>E-mail</strong><span>l.s_now8@hotmail.com</span></div></div>
@@ -1277,12 +1194,13 @@ footer{background:var(--black);border-top:1px solid var(--gray);padding:52px 48p
             <label>Serviço de Interesse</label>
             <select id="fService">
               <option value="">Selecione...</option>
+              <option>Motor de Portão</option>
+              <option>Fechadura Digital</option>
               <option>Câmera de Segurança</option>
               <option>Cerca Elétrica</option>
               <option>Vídeo Porteiro</option>
               <option>Alarme</option>
-              <option>Automatização de Portão e Travas Elétricas</option>
-              <option>Controle de Acesso / Fechadura</option>
+              <option>Controle de Acesso</option>
               <option>Outro</option>
             </select>
           </div>
@@ -1305,9 +1223,9 @@ footer{background:var(--black);border-top:1px solid var(--gray);padding:52px 48p
         <div style="font-size:1.15rem;font-weight:900;letter-spacing:-.03em;"><span style="color:var(--gold);">L.S</span> NOW</div>
         <p class="footer-brand-desc">Soluções em segurança eletrônica para residências, empresas e condomínios. Parceiro credenciado Intelbras.</p>
       </div>
-      <div class="footer-col"><div class="footer-col-title">Serviços</div><ul><li><a href="/cameras-de-seguranca/">Câmera de Segurança</a></li><li><a href="/cerca-eletrica/">Cerca Elétrica</a></li><li><a href="/video-porteiro/">Vídeo Porteiro</a></li><li><a href="/alarmes/">Alarme</a></li><li><a href="/automatizacao-de-portao/">Automatização</a></li><li><a href="/controle-de-acesso/">Controle de Acesso</a></li><li><a href="/fechadura-digital/">Fechadura Digital</a></li></ul></div>
+      <div class="footer-col"><div class="footer-col-title">Serviços</div><ul><li><a href="/cameras-de-seguranca/">Câmera de Segurança</a></li><li><a href="/cerca-eletrica/">Cerca Elétrica</a></li><li><a href="/video-porteiro/">Vídeo Porteiro</a></li><li><a href="/alarmes/">Alarme</a></li><li><a href="/automatizacao-de-portao/">Motor de Portão</a></li><li><a href="/controle-de-acesso/">Controle de Acesso</a></li><li><a href="/fechadura-digital/">Fechadura Digital</a></li></ul></div>
       <div class="footer-col"><div class="footer-col-title">Empresa</div><ul><li><a href="#sobre">Sobre Nós</a></li><li><a href="#clientes">Clientes</a></li><li><a href="#avaliacoes">Avaliações</a></li><li><a href="#perguntas">Dúvidas</a></li><li><a href="#contato">Contato</a></li></ul></div>
-      <div class="footer-col"><div class="footer-col-title">Parceiros</div><ul><li><a href="#">Intelbras</a></li><li><a href="#">Garen</a></li><li><a href="#">PPA</a></li><li><a href="#">Route 66</a></li><li><a href="#">Telman</a></li></ul></div>
+      <div class="footer-col"><div class="footer-col-title">Parceiros</div><ul><li><a href="#">Intelbras</a></li><li><a href="#">Garen</a></li><li><a href="#">Rossi</a></li><li><a href="#">PPA</a></li><li><a href="#">Route 66</a></li><li><a href="#">Telman</a></li></ul></div>
     </div>
     <div class="footer-bottom"><p>© 2026 L.S Now · Lazaro Junior de Souza Rodrigues Servicos · CNPJ 42.682.981/0001-44</p><p>Segurança eletrônica em Alphaville, Barueri, Santana de Parnaíba e Cajamar</p></div>
   </div>
@@ -1422,17 +1340,20 @@ const svcData = {
     ]
   },
   portao: {
-    title: 'Automatização de Portão e Travas Elétricas',
-    desc: 'Motores Garen de alta performance para portões deslizantes e basculantes, travas elétricas e controle remoto. Integração total com vídeo porteiro e câmeras.',
+    title: 'Motor de Portão e Trava Elétrica',
+    desc: 'Motores Garen e Rossi para portões deslizantes e basculantes, travas elétricas e controle remoto. Integração total com vídeo porteiro e câmeras.',
     items: [
       { src:'portao1.webp', label:'Motor Garen instalado' },
       { src:'portao2.webp', label:'Trava elétrica — portão deslizante' },
       { src:'portao.webp', label:'Motor Garen instalado' },
       { src:'portao3.webp', label:'Trava elétrica — portão deslizante' },
+      { src:'portao-rossi1.jpg', label:'Motor deslizante Rossi' },
+      { src:'portao-rossi2.jpg', label:'Motor basculante Rossi' },
+      { src:'portao-rossi3.jpg', label:'Motor Rossi New BV nano' },
     ]
   },
   acesso: {
-    title: 'Controle de Acesso / Fechadura',
+    title: 'Fechadura Digital e Controle de Acesso',
     desc: 'Fechaduras digitais, biometria, reconhecimento facial e cartões RFID. Controle múltiplos usuários, gere relatórios e gerencie tudo pelo celular.',
     items: [
       { src:'porteiro1.webp', label:'Leitor de acesso externo' },

@@ -609,7 +609,8 @@ body{font-family:var(--font);background:var(--black);color:var(--white);overflow
 .ig-section{background:var(--dark);padding:100px 0;}
 .ig-wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center;}
 .ig-text .subtext{margin-top:14px;max-width:420px;}
-.ig-card-profile{background:var(--dark2);border:1px solid var(--gray);border-radius:22px;padding:18px;box-shadow:0 20px 60px rgba(0,0,0,.35);}
+.ig-card-profile{display:block;color:inherit;text-decoration:none;cursor:pointer;transition:border-color .25s,transform .25s;background:var(--dark2);border:1px solid var(--gray);border-radius:22px;padding:18px;box-shadow:0 20px 60px rgba(0,0,0,.35);}
+.ig-card-profile:hover{border-color:var(--gold);transform:translateY(-3px);}
 .ig-prof{display:flex;align-items:center;gap:12px;margin-bottom:14px;}
 .ig-avatar{width:52px;height:52px;border-radius:50%;background:#fff;object-fit:contain;padding:4px;box-shadow:0 0 0 2px var(--dark2),0 0 0 4px #e1306c;}
 .ig-id{flex:1;min-width:0;line-height:1.3;}
@@ -619,7 +620,7 @@ body{font-family:var(--font);background:var(--black);color:var(--white);overflow
 .ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;border-radius:12px;overflow:hidden;}
 .ig-cell{position:relative;aspect-ratio:1;display:block;overflow:hidden;background:#000;}
 .ig-cell img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s,opacity .3s;}
-.ig-cell:hover img{transform:scale(1.06);opacity:.85;}
+.ig-card-profile:hover .ig-cell img,.ig-cell:hover img{transform:scale(1.06);opacity:.85;}
 .ig-play{position:absolute;top:8px;right:8px;filter:drop-shadow(0 1px 4px rgba(0,0,0,.7));}
 @media(max-width:900px){.ig-wrap{grid-template-columns:1fr;gap:32px;}.ig-section{padding:76px 0;}.ig-card-profile{padding:14px;}}
 
@@ -1096,14 +1097,14 @@ footer{background:var(--black);border-top:1px solid var(--gray);padding:52px 48p
       <h2 class="headline" id="ig-titulo">Veja as instalações <em>no Instagram</em>.</h2>
       <p class="subtext">Vídeos reais da equipe instalando motor de portão, câmeras e vídeo porteiro em Alphaville e região.</p>
     </div>
-    <div class="ig-card-profile gsap-fade">
+    <a class="ig-card-profile gsap-fade" href="https://www.instagram.com/l.s_now/" target="_blank" rel="noopener" aria-label="Abrir o Instagram da L.S Now (@l.s_now)">
       <div class="ig-prof">
         <img class="ig-avatar" src="img/favicon.png" alt="L.S Now" width="56" height="56">
         <div class="ig-id"><b>l.s_now</b><span>Segurança eletrônica</span></div>
-        <a class="ig-btn" href="https://www.instagram.com/l.s_now/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor"/></svg> Seguir</a>
+        <span class="ig-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor"/></svg> Seguir</span>
       </div>
-      <div class="ig-grid"><a class="ig-cell" href="https://www.instagram.com/reel/Dcdd76sR8-E/" target="_blank" rel="noopener" aria-label="Motor Garen instalado (abre no Instagram)"><img src="img/insta/Dcdd76sR8-E.jpg" alt="Motor Garen instalado" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a><a class="ig-cell" href="https://www.instagram.com/reel/DT9QEFwAEYD/" target="_blank" rel="noopener" aria-label="48 câmeras instaladas (abre no Instagram)"><img src="img/insta/DT9QEFwAEYD.jpg" alt="48 câmeras instaladas" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a><a class="ig-cell" href="https://www.instagram.com/reel/DDsocFuPfs7/" target="_blank" rel="noopener" aria-label="Motor deslizante Rossi (abre no Instagram)"><img src="img/insta/DDsocFuPfs7.jpg" alt="Motor deslizante Rossi" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a><a class="ig-cell" href="https://www.instagram.com/reel/DKAtgJbPFd-/" target="_blank" rel="noopener" aria-label="Câmera LPR que lê placa (abre no Instagram)"><img src="img/insta/DKAtgJbPFd-.jpg" alt="Câmera LPR que lê placa" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a><a class="ig-cell" href="https://www.instagram.com/reel/DDa28-Fv9YO/" target="_blank" rel="noopener" aria-label="Vídeo porteiro Intelbras (abre no Instagram)"><img src="img/insta/DDa28-Fv9YO.jpg" alt="Vídeo porteiro Intelbras" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a><a class="ig-cell" href="https://www.instagram.com/reel/DbW3MxNgQZ-/" target="_blank" rel="noopener" aria-label="Cerca elétrica instalada (abre no Instagram)"><img src="img/insta/DbW3MxNgQZ-.jpg" alt="Cerca elétrica instalada" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a></div>
-    </div>
+      <div class="ig-grid"><span class="ig-cell"><img src="img/insta/Dcdd76sR8-E.jpg" alt="Motor Garen instalado" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="ig-cell"><img src="img/insta/DT9QEFwAEYD.jpg" alt="48 câmeras instaladas" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="ig-cell"><img src="img/insta/DDsocFuPfs7.jpg" alt="Motor deslizante Rossi" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="ig-cell"><img src="img/insta/DKAtgJbPFd-.jpg" alt="Câmera LPR que lê placa" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="ig-cell"><img src="img/insta/DDa28-Fv9YO.jpg" alt="Vídeo porteiro Intelbras" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="ig-cell"><img src="img/insta/DbW3MxNgQZ-.jpg" alt="Cerca elétrica instalada" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div>
+    </a>
   </div>
 </section>
 

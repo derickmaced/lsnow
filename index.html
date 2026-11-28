@@ -630,8 +630,6 @@ body{font-family:var(--font);background:var(--black);color:var(--white);overflow
 .promo-strip{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;background:var(--gold);color:#000;text-decoration:none;padding:14px 20px;font-size:.92rem;text-align:center;position:relative;z-index:3;}
 .promo-strip b{font-weight:800;}
 .promo-go{font-weight:800;text-decoration:underline;text-underline-offset:3px;}
-.promo-dot{width:8px;height:8px;border-radius:50%;background:#000;animation:promoPulse 1.6s ease-in-out infinite;}
-@keyframes promoPulse{50%{opacity:.25;}}
 /* ── COMO FUNCIONA ── */
 .how-section{background:var(--black);padding:100px 0;}
 .how-head{text-align:center;margin-bottom:44px;}
@@ -666,6 +664,32 @@ body{font-family:var(--font);background:var(--black);color:var(--white);overflow
 .cmp td:last-child::before{content:"✓ ";color:var(--gold);font-weight:800;}
 @media(max-width:900px){.aud-grid{grid-template-columns:1fr;gap:56px;}.how-steps{grid-template-columns:1fr;}}
 @media(max-width:600px){.cmp{font-size:.8rem;}.cmp th,.cmp td{padding:11px 10px;}.cmp tbody th{width:30%;}.how-section,.aud-section{padding:76px 0;}.promo-strip{font-size:.84rem;}}
+
+
+/* ── SEÇÕES CLARAS (quebra o preto) ── */
+.how-section,.aud-section,.contact-section{--lt-bg:#f4f3ef;--lt-card:#fff;--lt-line:#e4e2db;--lt-ink:#141414;--lt-mut:#5c5c60;background:var(--lt-bg)!important;color:var(--lt-ink);border-top:none!important;}
+.how-section .headline,.aud-section .headline,.contact-section .contact-h3{color:var(--lt-ink);}
+.how-section .headline em,.aud-section .headline em{color:#b38f00;}
+.how-section .tag,.aud-section .tag,.contact-section .tag{color:#9a7b00;}
+.how-steps li,.aud-panel li{background:var(--lt-card);border-color:var(--lt-line);box-shadow:0 2px 14px rgba(0,0,0,.04);}
+.how-steps h3,.aud-panel li b{color:var(--lt-ink);}
+.how-steps p,.aud-panel li span{color:var(--lt-mut);font-weight:400;}
+.aud-tab{color:var(--lt-mut);border-color:#cfccc3;}
+.aud-tab.on{color:#000;}
+.cmp-wrap{border-color:var(--lt-line);background:var(--lt-card);}
+.cmp th,.cmp td{border-color:var(--lt-line);}
+.cmp thead th{background:#ecebe6;color:var(--lt-mut);}
+.cmp tbody th{color:var(--lt-ink);}
+.cmp td{color:var(--lt-mut);}
+.cmp td:last-child{color:var(--lt-ink);background:rgba(245,196,0,.12);}
+.cmp td:last-child::before{color:#9a7b00;}
+.contact-line-text strong{color:var(--lt-ink)!important;}
+.contact-line-text span{color:var(--lt-mut)!important;}
+.contact-icon svg{color:#9a7b00!important;}
+.contact-section .form label{color:var(--lt-mut);}
+.contact-section .form input,.contact-section .form textarea,.contact-section .form select{background:#fff;border-color:#d6d3ca;color:var(--lt-ink);}
+.contact-section .form input:focus,.contact-section .form textarea:focus,.contact-section .form select:focus{background:#fffdf3;border-color:rgba(184,154,0,.6);}
+.contact-section .form select option{background:#fff;color:#141414;}
 
 /* ── CONTACT ── */
 .contact-section{background:var(--dark);padding:110px 0;border-top:1px solid rgba(255,255,255,.06);}
@@ -914,7 +938,7 @@ footer{background:var(--black);border-top:1px solid var(--gray);padding:52px 48p
 
 <!-- ══ FAIXA PRONTA ENTREGA ══ -->
 <a class="promo-strip" href="https://wa.me/5511957696353?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20L.S%20Now%20e%20quero%20um%20or%C3%A7amento%20de%20motor%20de%20port%C3%A3o%20ou%20fechadura%20digital." target="_blank" rel="noopener" onclick="gtag_report_conversion();">
-  <span class="promo-dot"></span><span><b>Motor de portão e fechadura digital a pronta entrega.</b> Instalação rápida em Alphaville e região.</span><span class="promo-go">Pedir orçamento →</span>
+  <span><b>Motor de portão e fechadura digital a pronta entrega.</b> Instalação rápida em Alphaville e região.</span><span class="promo-go">Pedir orçamento →</span>
 </a>
 
 <!-- ══ CLIENTS ══ -->

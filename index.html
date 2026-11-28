@@ -876,6 +876,35 @@ footer{background:var(--black);border-top:1px solid var(--gray);padding:52px 48p
   .or-google{margin-left:0;}
 }
 
+
+/* ── AJUSTES MOBILE (2026-11-28) ── */
+.adm-drawer:not(.open){box-shadow:none;}
+@media(max-width:600px){
+  .hero-label{font-size:.6rem;letter-spacing:.14em;padding:0 16px;}
+  .hero h1{font-size:2.35rem!important;line-height:1.08;padding:0 16px!important;}
+  .hero-sub{font-size:.95rem;padding:0 22px!important;}
+  .hero-actions{flex-direction:column;align-items:stretch;width:100%;padding:0 24px;gap:10px;margin-top:26px;}
+  .hero-actions a{justify-content:center;}
+  .hero-trust{font-size:.76rem;gap:6px 10px;padding:0 16px;margin-top:20px;}
+  .hero-trust i{display:none;}
+  .hero-trust span{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:5px 10px;}
+  .hero-scroll-hint{display:none;}
+  .google-float{display:none!important;}
+  .wa-float{width:54px;height:54px;right:16px;bottom:16px;}
+  .founder-wrap{gap:22px;}
+  .founder-photo-card{max-width:230px;}
+  .section{padding:64px 0;}
+  .clients-section{padding-bottom:10px;}
+  .svc-card-img{aspect-ratio:16/9;}
+  .ig-section,.how-section,.aud-section,.contact-section{padding:64px 0!important;}
+  .reviews-section,.faq-section{padding:64px 0!important;}
+  .cta-section{padding:80px 0;}
+  .cta-section h2{font-size:2.3rem;}
+  .promo-strip{padding:12px 16px;gap:4px 10px;}
+  .wa-mock{border-width:6px;}
+  .stats-section{padding:56px 0!important;}
+}
+
 /* GSAP fade-in utility */
 .gsap-fade{opacity:0;}
 </style>

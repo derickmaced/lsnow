@@ -606,24 +606,22 @@ body{font-family:var(--font);background:var(--black);color:var(--white);overflow
 .svc-card{position:relative;}
 .svc-flag{position:absolute;top:14px;right:14px;z-index:3;background:var(--gold);color:#000;font-size:.68rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:5px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.4);}
 /* ── INSTAGRAM ── */
-.ig-section{background:var(--dark);padding:110px 0 100px;overflow:hidden;}
-.ig-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:44px;}
-.ig-head .subtext{margin-top:12px;}
-.ig-follow{white-space:nowrap;}
-.ig-slider{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);}
-.ig-slider::-webkit-scrollbar{display:none;}
-.ig-track{display:flex;width:max-content;}
-.ig-row{display:flex;gap:16px;padding-right:16px;}
-.ig-track.ig-anim{animation:igRoll 60s linear infinite;}
-.ig-slider:hover .ig-track{animation-play-state:paused;}
-@keyframes igRoll{to{transform:translateX(-50%);}}
-.ig-card{position:relative;flex:0 0 220px;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,.08);text-decoration:none;transition:transform .25s,border-color .25s;}
-.ig-card:hover{transform:translateY(-4px);border-color:var(--gold);}
-.ig-card img{width:100%;height:100%;object-fit:cover;display:block;}
-.ig-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.85));}
-.ig-card span{position:absolute;left:14px;right:14px;bottom:14px;z-index:2;color:#fff;font-size:.85rem;font-weight:600;line-height:1.35;}
-.ig-play{position:absolute;top:12px;right:12px;z-index:2;filter:drop-shadow(0 2px 6px rgba(0,0,0,.6));}
-@media(max-width:768px){.ig-section{padding:80px 0 70px;}.ig-card{flex-basis:168px;}.ig-track.ig-anim{animation-duration:45s;}}
+.ig-section{background:var(--dark);padding:100px 0;}
+.ig-wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center;}
+.ig-text .subtext{margin-top:14px;max-width:420px;}
+.ig-card-profile{background:var(--dark2);border:1px solid var(--gray);border-radius:22px;padding:18px;box-shadow:0 20px 60px rgba(0,0,0,.35);}
+.ig-prof{display:flex;align-items:center;gap:12px;margin-bottom:14px;}
+.ig-avatar{width:52px;height:52px;border-radius:50%;background:#fff;object-fit:contain;padding:4px;box-shadow:0 0 0 2px var(--dark2),0 0 0 4px #e1306c;}
+.ig-id{flex:1;min-width:0;line-height:1.3;}
+.ig-id b{display:block;font-size:1rem;}
+.ig-id span{font-size:.8rem;color:var(--light);}
+.ig-btn{display:inline-flex;align-items:center;gap:6px;background:var(--gold);color:#000;font-weight:700;font-size:.85rem;text-decoration:none;padding:9px 16px;border-radius:10px;white-space:nowrap;}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;border-radius:12px;overflow:hidden;}
+.ig-cell{position:relative;aspect-ratio:1;display:block;overflow:hidden;background:#000;}
+.ig-cell img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s,opacity .3s;}
+.ig-cell:hover img{transform:scale(1.06);opacity:.85;}
+.ig-play{position:absolute;top:8px;right:8px;filter:drop-shadow(0 1px 4px rgba(0,0,0,.7));}
+@media(max-width:900px){.ig-wrap{grid-template-columns:1fr;gap:32px;}.ig-section{padding:76px 0;}.ig-card-profile{padding:14px;}}
 
 
 /* ── FAIXA PRONTA ENTREGA ── */
@@ -631,14 +629,26 @@ body{font-family:var(--font);background:var(--black);color:var(--white);overflow
 .promo-strip b{font-weight:800;}
 .promo-go{font-weight:800;text-decoration:underline;text-underline-offset:3px;}
 /* ── COMO FUNCIONA ── */
-.how-section{background:var(--black);padding:100px 0;}
-.how-head{text-align:center;margin-bottom:44px;}
-.how-steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:0;margin:0;}
-.how-steps li{background:var(--dark2);border:1px solid var(--gray);border-radius:18px;padding:28px;}
-.how-n{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--gold);color:#000;font-weight:900;margin-bottom:16px;}
-.how-steps h3{font-size:1.15rem;font-weight:700;margin-bottom:8px;letter-spacing:-.01em;}
-.how-steps p{color:var(--light);font-size:.92rem;line-height:1.65;font-weight:300;}
-.how-cta{text-align:center;margin-top:36px;}
+.how-section{padding:100px 0;}
+.how-wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+.how-list{list-style:none;padding:0;margin:28px 0 30px;display:grid;gap:18px;}
+.how-list li{display:flex;gap:16px;align-items:flex-start;}
+.how-n{flex:0 0 36px;height:36px;border-radius:50%;background:var(--gold);color:#000;font-weight:900;display:flex;align-items:center;justify-content:center;}
+.how-list b{display:block;font-size:1.05rem;margin-bottom:2px;}
+.how-list p{margin:0;font-size:.92rem;line-height:1.55;}
+.wa-mock{max-width:380px;justify-self:center;width:100%;border-radius:26px;overflow:hidden;background:#efeae2;box-shadow:0 24px 60px rgba(0,0,0,.18);border:8px solid #141414;}
+.wa-top{display:flex;align-items:center;gap:10px;background:#075e54;color:#fff;padding:12px 14px;}
+.wa-top img{width:34px;height:34px;border-radius:50%;background:#fff;padding:3px;object-fit:contain;}
+.wa-top b{display:block;font-size:.92rem;}
+.wa-top span{font-size:.72rem;opacity:.8;}
+.wa-body{padding:16px 12px 20px;display:flex;flex-direction:column;gap:8px;}
+.wa-msg{max-width:82%;padding:8px 11px;border-radius:10px;font-size:.84rem;line-height:1.45;color:#111;box-shadow:0 1px 1px rgba(0,0,0,.08);}
+.wa-msg.me{align-self:flex-end;background:#d9fdd3;border-top-right-radius:2px;}
+.wa-msg.them{align-self:flex-start;background:#fff;border-top-left-radius:2px;}
+.wa-photo{padding:4px;}
+.wa-photo img{display:block;width:170px;height:120px;object-fit:cover;border-radius:7px;}
+.wa-photo span{display:block;padding:4px 6px 2px;}
+@media(max-width:900px){.how-wrap{grid-template-columns:1fr;gap:40px;}.how-section{padding:72px 0;}.how-btn{width:100%;justify-content:center;}}
 /* ── PRA QUEM + COMPARATIVO ── */
 .aud-section{background:var(--black);padding:110px 0;border-top:1px solid rgba(255,255,255,.06);}
 .aud-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:start;}
@@ -662,7 +672,7 @@ body{font-family:var(--font);background:var(--black);color:var(--white);overflow
 .cmp td{color:var(--light);}
 .cmp td:last-child{color:var(--white);background:rgba(245,196,0,.06);}
 .cmp td:last-child::before{content:"✓ ";color:var(--gold);font-weight:800;}
-@media(max-width:900px){.aud-grid{grid-template-columns:1fr;gap:56px;}.how-steps{grid-template-columns:1fr;}}
+@media(max-width:900px){.aud-grid{grid-template-columns:1fr;gap:56px;}}
 @media(max-width:600px){.cmp{font-size:.8rem;}.cmp th,.cmp td{padding:11px 10px;}.cmp tbody th{width:30%;}.how-section,.aud-section{padding:76px 0;}.promo-strip{font-size:.84rem;}}
 
 
@@ -671,9 +681,9 @@ body{font-family:var(--font);background:var(--black);color:var(--white);overflow
 .how-section .headline,.aud-section .headline,.contact-section .contact-h3{color:var(--lt-ink);}
 .how-section .headline em,.aud-section .headline em{color:#b38f00;}
 .how-section .tag,.aud-section .tag,.contact-section .tag{color:#9a7b00;}
-.how-steps li,.aud-panel li{background:var(--lt-card);border-color:var(--lt-line);box-shadow:0 2px 14px rgba(0,0,0,.04);}
-.how-steps h3,.aud-panel li b{color:var(--lt-ink);}
-.how-steps p,.aud-panel li span{color:var(--lt-mut);font-weight:400;}
+.aud-panel li{background:var(--lt-card);border-color:var(--lt-line);box-shadow:0 2px 14px rgba(0,0,0,.04);}
+.how-list b,.aud-panel li b{color:var(--lt-ink);}
+.how-list p,.aud-panel li span{color:var(--lt-mut);font-weight:400;}
 .aud-tab{color:var(--lt-mut);border-color:#cfccc3;}
 .aud-tab.on{color:#000;}
 .cmp-wrap{border-color:var(--lt-line);background:var(--lt-card);}
@@ -1055,41 +1065,47 @@ footer{background:var(--black);border-top:1px solid var(--gray);padding:52px 48p
 
 <!-- ══ COMO FUNCIONA ══ -->
 <section class="how-section" id="como-funciona">
-  <div class="container">
-    <div class="how-head gsap-fade">
+  <div class="container how-wrap">
+    <div class="gsap-fade">
       <div class="tag">Como funciona</div>
-      <h2 class="headline">Do WhatsApp à <em>instalação</em>.</h2>
+      <h2 class="headline">Orçamento em <em>3 passos</em>.</h2>
+      <ol class="how-list">
+        <li><span class="how-n">1</span><div><b>Chama no WhatsApp</b><p>Manda uma foto do portão, da porta ou do local.</p></div></li>
+        <li><span class="how-n">2</span><div><b>Recebe o orçamento grátis</b><p>Com o equipamento certo pro seu caso.</p></div></li>
+        <li><span class="how-n">3</span><div><b>A equipe instala</b><p>Tudo testado e configurado com você.</p></div></li>
+      </ol>
+      <a class="btn-gold how-btn" href="https://wa.me/5511957696353?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20L.S%20Now%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" onclick="gtag_report_conversion();">Pedir orçamento no WhatsApp</a>
     </div>
-    <ol class="how-steps">
-      <li class="gsap-fade"><span class="how-n">1</span><h3>Chama no WhatsApp</h3><p>Conta o que precisa e, se puder, manda uma foto do portão, da porta ou do local das câmeras.</p></li>
-      <li class="gsap-fade"><span class="how-n">2</span><h3>Recebe o orçamento grátis</h3><p>Indicamos o equipamento certo pro seu caso, sem empurrar o que você não precisa.</p></li>
-      <li class="gsap-fade"><span class="how-n">3</span><h3>A equipe instala e configura</h3><p>Instalação limpa, tudo testado com você, app e controles configurados. E suporte quando precisar.</p></li>
-    </ol>
-    <div class="how-cta"><a class="btn-gold" href="https://wa.me/5511957696353?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20L.S%20Now%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" onclick="gtag_report_conversion();">Começar pelo WhatsApp</a></div>
+    <div class="wa-mock gsap-fade" aria-hidden="true">
+      <div class="wa-top"><img src="img/favicon.png" alt=""><div><b>L.S Now</b><span>online</span></div></div>
+      <div class="wa-body">
+        <div class="wa-msg me">Oi! Quero colocar motor no meu portão de correr 🙂</div>
+        <div class="wa-msg me wa-photo"><img src="portao1.webp" alt=""><span>Esse aqui</span></div>
+        <div class="wa-msg them">Oi! Pelo tamanho, esse portão vai bem com um motor deslizante. Já te passo o orçamento com a instalação 👍</div>
+        <div class="wa-msg them">Temos a pronta entrega, dá pra instalar ainda essa semana.</div>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- ══ INSTAGRAM ══ (capas em img/insta/<código>.jpg; pra trocar, edite a lista de cards) -->
+<!-- ══ INSTAGRAM ══ (capas em img/insta/<código>.jpg; pra trocar, edite os links abaixo) -->
 <section class="ig-section" id="instagram" aria-labelledby="ig-titulo">
-  <div class="container ig-head gsap-fade">
-    <div>
+  <div class="container ig-wrap">
+    <div class="ig-text gsap-fade">
       <div class="tag">Instagram</div>
-      <h2 class="headline" id="ig-titulo">Instalações <em>reais</em>, toda semana.</h2>
-      <p class="subtext">Acompanhe os trabalhos da equipe em Alphaville e região no <b>@l.s_now</b>.</p>
+      <h2 class="headline" id="ig-titulo">Veja as instalações <em>no Instagram</em>.</h2>
+      <p class="subtext">Vídeos reais da equipe instalando motor de portão, câmeras e vídeo porteiro em Alphaville e região.</p>
     </div>
-    <a class="btn-gold ig-follow" href="https://www.instagram.com/l.s_now/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor"/></svg> Seguir @l.s_now</a>
+    <div class="ig-card-profile gsap-fade">
+      <div class="ig-prof">
+        <img class="ig-avatar" src="img/favicon.png" alt="L.S Now" width="56" height="56">
+        <div class="ig-id"><b>l.s_now</b><span>L.S Now · Segurança eletrônica</span></div>
+        <a class="ig-btn" href="https://www.instagram.com/l.s_now/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor"/></svg> Seguir</a>
+      </div>
+      <div class="ig-grid"><a class="ig-cell" href="https://www.instagram.com/reel/Dcdd76sR8-E/" target="_blank" rel="noopener" aria-label="Motor Garen instalado (abre no Instagram)"><img src="img/insta/Dcdd76sR8-E.jpg" alt="Motor Garen instalado" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a><a class="ig-cell" href="https://www.instagram.com/reel/DT9QEFwAEYD/" target="_blank" rel="noopener" aria-label="48 câmeras instaladas (abre no Instagram)"><img src="img/insta/DT9QEFwAEYD.jpg" alt="48 câmeras instaladas" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a><a class="ig-cell" href="https://www.instagram.com/reel/DDsocFuPfs7/" target="_blank" rel="noopener" aria-label="Motor deslizante Rossi (abre no Instagram)"><img src="img/insta/DDsocFuPfs7.jpg" alt="Motor deslizante Rossi" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a><a class="ig-cell" href="https://www.instagram.com/reel/DKAtgJbPFd-/" target="_blank" rel="noopener" aria-label="Câmera LPR que lê placa (abre no Instagram)"><img src="img/insta/DKAtgJbPFd-.jpg" alt="Câmera LPR que lê placa" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a><a class="ig-cell" href="https://www.instagram.com/reel/DDa28-Fv9YO/" target="_blank" rel="noopener" aria-label="Vídeo porteiro Intelbras (abre no Instagram)"><img src="img/insta/DDa28-Fv9YO.jpg" alt="Vídeo porteiro Intelbras" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a><a class="ig-cell" href="https://www.instagram.com/reel/DbW3MxNgQZ-/" target="_blank" rel="noopener" aria-label="Cerca elétrica instalada (abre no Instagram)"><img src="img/insta/DbW3MxNgQZ-.jpg" alt="Cerca elétrica instalada" loading="lazy" decoding="async"><svg class="ig-play" width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a></div>
+    </div>
   </div>
-  <div class="ig-slider"><div class="ig-track"><div class="ig-row"><a class="ig-card" href="https://www.instagram.com/reel/Dcdd76sR8-E/" target="_blank" rel="noopener"><img src="img/insta/Dcdd76sR8-E.jpg" alt="Motor Garen instalado" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Motor Garen instalado</span></a><a class="ig-card" href="https://www.instagram.com/reel/DDsocFuPfs7/" target="_blank" rel="noopener"><img src="img/insta/DDsocFuPfs7.jpg" alt="Motor deslizante Rossi" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Motor deslizante Rossi</span></a><a class="ig-card" href="https://www.instagram.com/reel/DT9QEFwAEYD/" target="_blank" rel="noopener"><img src="img/insta/DT9QEFwAEYD.jpg" alt="48 câmeras: cliente satisfeito" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>48 câmeras: cliente satisfeito</span></a><a class="ig-card" href="https://www.instagram.com/reel/DDp8P4NPMDx/" target="_blank" rel="noopener"><img src="img/insta/DDp8P4NPMDx.jpg" alt="Motor basculante Rossi" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Motor basculante Rossi</span></a><a class="ig-card" href="https://www.instagram.com/p/DbWNDS1FD4D/" target="_blank" rel="noopener"><img src="img/insta/DbWNDS1FD4D.jpg" alt="7 erros que deixam sua casa vulnerável" loading="lazy" decoding="async" width="480" height="853"><span>7 erros que deixam sua casa vulnerável</span></a><a class="ig-card" href="https://www.instagram.com/reel/DDa28-Fv9YO/" target="_blank" rel="noopener"><img src="img/insta/DDa28-Fv9YO.jpg" alt="Vídeo porteiro Intelbras" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Vídeo porteiro Intelbras</span></a><a class="ig-card" href="https://www.instagram.com/reel/DDIsBIUPXAV/" target="_blank" rel="noopener"><img src="img/insta/DDIsBIUPXAV.jpg" alt="Motor Rossi New BV nano" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Motor Rossi New BV nano</span></a><a class="ig-card" href="https://www.instagram.com/reel/DKAtgJbPFd-/" target="_blank" rel="noopener"><img src="img/insta/DKAtgJbPFd-.jpg" alt="Câmera LPR que lê placa" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Câmera LPR que lê placa</span></a><a class="ig-card" href="https://www.instagram.com/reel/DbW3MxNgQZ-/" target="_blank" rel="noopener"><img src="img/insta/DbW3MxNgQZ-.jpg" alt="Mais uma cerca elétrica" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Mais uma cerca elétrica</span></a><a class="ig-card" href="https://www.instagram.com/reel/DFghH37vsYg/" target="_blank" rel="noopener"><img src="img/insta/DFghH37vsYg.jpg" alt="Portão automatizado" loading="lazy" decoding="async" width="480" height="853"><svg class="ig-play" width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Portão automatizado</span></a></div></div></div>
 </section>
-<script>
-  (() => {
-    const t = document.querySelector('#instagram .ig-track');
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const c = t.firstElementChild.cloneNode(true); c.setAttribute('aria-hidden','true');
-    c.querySelectorAll('a').forEach(a => a.tabIndex = -1); t.append(c);
-    t.classList.add('ig-anim');
-  })();
-</script>
 
 <!-- SERVICE MODAL -->
 <div class="svc-modal-overlay" id="svcModalOverlay" onclick="closeSvcOutside(event)">
